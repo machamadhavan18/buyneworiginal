@@ -1,0 +1,12 @@
+{
+  "name": "buyneworiginal",
+  "version": "1.0.0",
+  "description": "Buynew Original Products affiliate marketplace storefront for Amazon, Flipkart, and Meesho",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

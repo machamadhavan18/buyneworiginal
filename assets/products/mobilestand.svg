@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <radialGradient id="g4" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8e8ea"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g4)"/>
+  <ellipse cx="300" cy="368" rx="130" ry="20" fill="#c9cacf" opacity="0.6"/>
+  <!-- Aluminum stand base & arm -->
+  <rect x="215" y="334" width="170" height="22" rx="10" fill="#8e949c"/>
+  <path d="M295 334 L270 215 L312 215 L335 334 Z" fill="#b4bac2"/>
+  <!-- Phone resting on stand -->
+  <g transform="translate(228,85) rotate(-6)">
+    <rect x="0" y="0" width="144" height="240" rx="22" fill="#1e2024"/>
+    <rect x="8" y="10" width="128" height="220" rx="16" fill="#2d3442"/>
+    <rect x="46" y="16" width="52" height="10" rx="5" fill="#18191c"/>
+    <circle cx="72" cy="118" r="28" fill="#e9a13b" opacity="0.9"/>
+    <polygon points="66,105 66,131 86,118" fill="#1e2024"/>
+  </g>
+</svg>

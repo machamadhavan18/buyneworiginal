@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <radialGradient id="g5" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eee6da"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g5)"/>
+  <ellipse cx="300" cy="365" rx="135" ry="20" fill="#d3c8b7" opacity="0.6"/>
+  <!-- Coiled cable -->
+  <circle cx="300" cy="235" r="98" fill="none" stroke="#2c2e33" stroke-width="22"/>
+  <circle cx="300" cy="235" r="78" fill="none" stroke="#454952" stroke-width="14"/>
+  <circle cx="300" cy="235" r="98" fill="none" stroke="#e9a13b" stroke-width="4" stroke-dasharray="10 14"/>
+  <!-- Connector plugs -->
+  <rect x="205" y="100" width="38" height="58" rx="8" fill="#23252a"/>
+  <rect x="213" y="76" width="22" height="26" rx="4" fill="#b7bec8"/>
+  <rect x="357" y="100" width="38" height="58" rx="8" fill="#23252a"/>
+  <rect x="365" y="76" width="22" height="26" rx="4" fill="#b7bec8"/>
+  <rect x="258" y="302" width="84" height="22" rx="10" fill="#d8831f"/>
+</svg>

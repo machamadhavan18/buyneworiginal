@@ -1,0 +1,13 @@
+# Sensitive auth & temporary files
+data/auth.json
+data/*.tmp
+.env
+.env.*
+
+# Build / archive outputs
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+node_modules/

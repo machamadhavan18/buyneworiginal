@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Buynew Original Products | Shop Curated Deals Across Amazon, Flipkart &amp; Meesho</title>
+  <meta name="description" content="Buynew Original Products — Amazon & Flipkart style curated shopping across Amazon, Flipkart, and Meesho with Today's Deals, side-by-side product compare, ratings, reviews, and 1-tap Buy Now checkout." />
+  <meta name="keywords" content="Buynew Original Products, Amazon deals India, Flipkart offers, Meesho finds, compare prices, under 999 gadgets" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#131921" />
+  <link rel="canonical" id="canonicalLink" href="" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Buynew Original Products" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="Buynew Original Products — Curated Deals Across Amazon, Flipkart &amp; Meesho" />
+  <meta property="og:description" content="Compare prices, ratings, features &amp; honest limitations across Amazon, Flipkart &amp; Meesho with direct Buy Now checkout." />
+  <meta property="og:image" content="assets/og-cover.svg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Buynew Original Products | Multi-App Shopping" />
+  <meta name="twitter:description" content="Today's Deals, side-by-side compare, and direct Buy Now links across Amazon, Flipkart &amp; Meesho." />
+  <meta name="twitter:image" content="assets/og-cover.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff9900'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' text-anchor='middle' fill='%23131921'%3EB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script id="seoSchema" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Buynew Original Products",
+      "description": "Curated marketplace discoveries across Amazon, Flipkart, and Meesho."
+    }
+  </script>
+</head>
+<body>
+  <div class="announcement">
+    <span>🔥 <strong>Buynew Original Products</strong> — Compare Today's Deals across Amazon, Flipkart &amp; Meesho · Affiliate links may earn a commission at no extra cost to you</span>
+  </div>
+
+  <!-- Amazon / Flipkart Inspired Marketplace Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a class="brand" href="#" aria-label="Buynew Original Products home">
+        <span class="brand-mark">B</span>
+        <span class="brand-text">
+          <span class="brand-title">BUYNEW <b>ORIGINAL</b></span>
+          <small>AMAZON · FLIPKART · MEESHO</small>
+        </span>
+      </a>
+
+      <button class="location-pill" id="pincodeBtn" type="button" title="Set delivery pincode">
+        <span class="loc-pin">📍</span>
+        <span>
+          <small>Deliver to</small>
+          <strong id="pincodeDisplay">India · Set Pincode</strong>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mega Search Bar with Category Scope & Autocomplete -->
+    <div class="mega-search-wrap">
+      <form class="mega-search" id="megaSearchForm" role="search">
+        <select id="searchScopeSelect" aria-label="Search category scope">
+          <option value="All">All</option>
+          <option value="Mobiles & Accessories">Mobiles</option>
+          <option value="Gadgets & Electronics">Gadgets</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Home & Kitchen">Home</option>
+        </select>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Search earbuds, lamps, mobile stands, bags..." aria-label="Search products" />
+        <button class="mega-search-btn" type="submit" aria-label="Search">⌕</button>
+      </form>
+      <div class="search-suggestions hidden" id="searchSuggestions" role="listbox" aria-label="Search suggestions"></div>
+    </div>
+
+    <div class="header-actions">
+      <span class="sync-badge" id="syncBadge">Syncing...</span>
+      <button class="header-tool-btn" id="compareNavBtn" type="button" title="Compare products side-by-side">
+        <span>⇄</span>
+        <span class="nav-label">Compare</span>
+        <span class="count-pill" id="compareCount">0</span>
+      </button>
+      <button class="header-tool-btn" id="wishlistNav" type="button" title="Saved wishlist">
+        <span class="heart-icon">♡</span>
+        <span class="nav-label">Saved</span>
+        <span class="count-pill" id="wishlistCount">0</span>
+      </button>
+      <button class="header-tool-btn cart-pill-btn" id="cartNavBtn" type="button" title="Open Shopping Bag">
+        <span>🛒</span>
+        <span class="nav-label">Bag</span>
+        <span class="count-pill accent" id="cartCount">0</span>
+      </button>
+      <button class="admin-link" id="adminOpen" type="button">Admin</button>
+    </div>
+  </header>
+
+  <!-- Flipkart-style Horizontal Category Strip -->
+  <nav class="top-category-strip" id="topCategoryStrip" aria-label="Quick categories">
+    <button class="strip-cat active" type="button" data-quick-cat="All"><span>✦</span>All Finds</button>
+    <button class="strip-cat" type="button" data-quick-deals="true"><span>🔥</span>Today's Deals</button>
+    <button class="strip-cat" type="button" data-quick-budget="499"><span>₹</span>Under ₹499</button>
+    <button class="strip-cat" type="button" data-quick-budget="999"><span>🏷️</span>Under ₹999</button>
+    <button class="strip-cat" type="button" data-quick-cat="Mobiles & Accessories"><span>📱</span>Mobiles &amp; Acc.</button>
+    <button class="strip-cat" type="button" data-quick-cat="Gadgets & Electronics"><span>🎧</span>Gadgets</button>
+    <button class="strip-cat" type="button" data-quick-cat="Fashion"><span>🎒</span>Fashion</button>
+    <button class="strip-cat" type="button" data-quick-cat="Home & Kitchen"><span>🏠</span>Home &amp; Kitchen</button>
+    <a class="strip-cat" href="#videos"><span>▶</span>Video Reviews</a>
+  </nav>
+
+  <main>
+    <!-- Promo Carousel Banner (Amazon/Flipkart style) -->
+    <section class="promo-carousel-section" aria-label="Featured promotions">
+      <div class="promo-carousel" id="promoCarousel">
+        <div class="promo-track" id="promoTrack">
+          <div class="promo-slide slide-deals">
+            <div class="promo-copy">
+              <span class="promo-tag">🔥 TODAY'S SUPER DEALS</span>
+              <h1>Compare Prices Across<br><em>Amazon, Flipkart &amp; Meesho</em></h1>
+              <p>Spot the lowest price, read honest pros &amp; limitations, and tap <strong>Buy Now</strong> to check out directly on official apps.</p>
+              <div class="promo-ctas">
+                <a class="button button-amber" href="#deals">Shop Today's Deals →</a>
+                <a class="button button-glass" href="#products">Browse All Products</a>
+              </div>
+            </div>
+            <div class="promo-visual">
+              <img src="assets/products/earbuds.svg" alt="Wireless Earbuds deal" width="600" height="450" fetchpriority="high" decoding="async" />
+              <div class="promo-float-badge">Up to <b>53% OFF</b></div>
+            </div>
+          </div>
+
+          <div class="promo-slide slide-under999">
+            <div class="promo-copy">
+              <span class="promo-tag">🏷️ BUDGET STORE · UNDER ₹999</span>
+              <h2>Smart Everyday Gadgets<br>Without Overspending</h2>
+              <p>Handpicked earbuds, rechargeable fans, desk lamps, and mobile stands tested for daily student &amp; home use.</p>
+              <div class="promo-ctas">
+                <button class="button button-amber" type="button" id="bannerUnder999Btn">Explore Under ₹999 →</button>
+                <a class="button button-glass" href="#videos">Watch 60s Demos ▶</a>
+              </div>
+            </div>
+            <div class="promo-visual">
+              <img src="assets/products/smartwatch.svg" alt="Smartwatch and gadgets" width="600" height="450" loading="lazy" decoding="async" />
+              <div class="promo-float-badge">Starts <b>₹279</b></div>
+            </div>
+          </div>
+
+          <div class="promo-slide slide-home">
+            <div class="promo-copy">
+              <span class="promo-tag">🏠 HOME, KITCHEN &amp; FASHION</span>
+              <h2>Organize Your Desk, Kitchen<br>&amp; Daily Carry</h2>
+              <p>Compare verified Amazon, Flipkart &amp; Meesho options side-by-side before placing your order.</p>
+              <div class="promo-ctas">
+                <button class="button button-amber" type="button" id="bannerHomeBtn">Shop Home &amp; Kitchen →</button>
+                <button class="button button-glass" type="button" id="bannerCompareBtn">Compare Products ⇄</button>
+              </div>
+            </div>
+            <div class="promo-visual">
+              <img src="assets/products/desklamp.svg" alt="Flexible LED Study Desk Lamp" width="600" height="450" loading="lazy" decoding="async" />
+              <div class="promo-float-badge">1-Tap <b>Checkout</b></div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-arrow prev" id="carouselPrev" type="button" aria-label="Previous slide">‹</button>
+        <button class="carousel-arrow next" id="carouselNext" type="button" aria-label="Next slide">›</button>
+        <div class="carousel-dots" id="carouselDots">
+          <button class="dot-btn active" type="button" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot-btn" type="button" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot-btn" type="button" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Marketplace Strip -->
+    <section class="trust-strip" aria-label="Storefront highlights">
+      <div><span>✓</span> <strong>Curated Finds</strong> — Handpicked across 3 apps</div>
+      <div><span>⇄</span> <strong>Price &amp; Feature Compare</strong> — Side-by-side table</div>
+      <div><span>🛒</span> <strong>Multi-App Bag</strong> — Shortlist &amp; checkout faster</div>
+      <div><span>🔒</span> <strong>Official App Checkout</strong> — Amazon, Flipkart &amp; Meesho</div>
+    </section>
+
+    <!-- Today's Deals Block -->
+    <section class="section deals-section" id="deals">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">🔥 DEALS OF THE DAY</span>
+          <h2>Today's Deals</h2>
+        </div>
+        <button class="button button-outline" type="button" id="viewAllDealsBtn">Filter all deals →</button>
+      </div>
+      <div class="deals-grid" id="dealsGrid"></div>
+    </section>
+
+    <!-- Main Marketplace Catalog with Amazon/Flipkart Left Sidebar Filters -->
+    <section class="section marketplace-section" id="products">
+      <div class="marketplace-top-bar">
+        <div>
+          <span class="eyebrow">ALL MARKETPLACE PRODUCTS</span>
+          <h2 id="productsHeading">All Curated Products</h2>
+          <p class="results-meta" id="resultsMeta">Showing 0 products</p>
+        </div>
+
+        <div class="marketplace-controls">
+          <button class="button button-outline mobile-filter-btn" id="openMobileFiltersBtn" type="button">
+            ☰ Filters
+          </button>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Avg. Customer Review</option>
+            <option value="discount">Discount: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="active-filters-bar hidden" id="activeFiltersBar"></div>
+
+      <div class="marketplace-layout">
+        <!-- Left Sidebar Filters (Desktop + Mobile Slide Drawer) -->
+        <aside class="filter-sidebar" id="filterSidebar" aria-label="Product filters">
+          <div class="sidebar-mobile-head">
+            <strong>Filters</strong>
+            <button type="button" id="closeMobileFiltersBtn" aria-label="Close filters">×</button>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-head">
+              <h4>Category</h4>
+              <button class="clear-link" type="button" id="clearFiltersBtn">Clear all</button>
+            </div>
+            <div class="sidebar-radio-list" id="sidebarCategoryList">
+              <button class="side-choice active" type="button" data-category="All">All Categories</button>
+              <button class="side-choice" type="button" data-category="Mobiles & Accessories">Mobiles &amp; Accessories</button>
+              <button class="side-choice" type="button" data-category="Gadgets & Electronics">Gadgets &amp; Electronics</button>
+              <button class="side-choice" type="button" data-category="Fashion">Fashion</button>
+              <button class="side-choice" type="button" data-category="Home & Kitchen">Home &amp; Kitchen</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h4>Shopping App</h4>
+            <div class="sidebar-radio-list" id="platformFilters">
+              <button class="side-choice active" type="button" data-platform="All">All Apps</button>
+              <button class="side-choice" type="button" data-platform="Amazon">Amazon</button>
+              <button class="side-choice" type="button" data-platform="Flipkart">Flipkart</button>
+              <button class="side-choice" type="button" data-platform="Meesho">Meesho</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h4>Price</h4>
+            <div class="sidebar-radio-list" id="budgetFilters">
+              <button class="side-choice active" type="button" data-budget="all">Any Price</button>
+              <button class="side-choice" type="button" data-budget="499">Under ₹499</button>
+              <button class="side-choice" type="button" data-budget="999">Under ₹999</button>
+              <button class="side-choice" type="button" data-budget="1999">Under ₹1,999</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h4>Customer Rating</h4>
+            <div class="sidebar-radio-list" id="ratingFilters">
+              <button class="side-choice active" type="button" data-min-rating="0">All Ratings</button>
+              <button class="side-choice" type="button" data-min-rating="4">4.0 ★ &amp; up</button>
+              <button class="side-choice" type="button" data-min-rating="4.3">4.3 ★ &amp; up</button>
+              <button class="side-choice" type="button" data-min-rating="4.5">4.5 ★ &amp; up</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h4>Discount</h4>
+            <div class="sidebar-radio-list" id="discountFilters">
+              <button class="side-choice active" type="button" data-min-discount="0">Any Discount</button>
+              <button class="side-choice" type="button" data-min-discount="40">40% Off or more</button>
+              <button class="side-choice" type="button" data-min-discount="50">50% Off or more</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <label class="side-checkbox">
+              <input type="checkbox" id="dealsOnlyFilter" />
+              <span>Today's Deals Only</span>
+            </label>
+          </div>
+        </aside>
+
+        <div class="marketplace-results">
+          <div class="product-grid" id="productGrid"></div>
+          <div class="empty-state hidden" id="emptyState">
+            <strong>No matching products found.</strong>
+            <p>Try clearing your search or adjusting sidebar filters.</p>
+            <button class="button button-dark" type="button" id="resetFiltersBtn">Reset all filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed Strip (Amazon/Flipkart style) -->
+    <section class="section recently-viewed-section hidden" id="recentlyViewedSection">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR BROWSING HISTORY</span>
+          <h2>Recently Viewed</h2>
+        </div>
+        <button class="plain-button" type="button" id="clearHistoryBtn">Clear history</button>
+      </div>
+      <div class="recent-grid" id="recentlyViewedGrid"></div>
+    </section>
+
+    <!-- Video Reviews -->
+    <section class="video-section" id="videos">
+      <div class="video-copy">
+        <span class="eyebrow">WATCH BEFORE YOU BUY</span>
+        <h2>Short Reels.<br><em>Honest Reviews.</em></h2>
+        <p>
+          Every review follows a clear format: quick hook, 3 useful features, honest advantages &amp; limitations,
+          and direct Buy Now links for Amazon, Flipkart, or Meesho.
+        </p>
+        <div class="video-checklist">
+          <div>✓ 3 key features tested</div>
+          <div>✓ Real pros &amp; limitations</div>
+          <div>✓ Clear affiliate disclosure</div>
+        </div>
+        <a class="button button-amber" href="#videoGrid">Watch product demos →</a>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <!-- Social Channels -->
+    <section class="section channels-section" id="channels">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">FOLLOW &amp; SHARE DEALS</span>
+          <h2>Daily finds &amp; deal alerts</h2>
+        </div>
+        <p>Catch new unboxing reels, YouTube Shorts, and daily price-drop alerts across our channels.</p>
+      </div>
+      <div class="channels-grid" id="channelsGrid"></div>
+    </section>
+
+    <!-- About & Affiliate Disclosure -->
+    <section class="about-band" id="about">
+      <div class="about-left">
+        <span class="eyebrow">ABOUT &amp; AFFILIATE DISCLOSURE</span>
+        <h2>Buynew Original.<br>Smarter shopping.</h2>
+      </div>
+      <div class="about-right">
+        <p>
+          <strong>Buynew Original Products</strong> combines the browsing, filtering, comparison, and shopping-bag convenience
+          of major shopping apps for curated picks from <strong>Amazon</strong>, <strong>Flipkart</strong>, and <strong>Meesho</strong>.
+        </p>
+        <p class="disclosure-box">
+          <strong>Affiliate Transparency:</strong> Some links on this website are affiliate links. When you tap Buy Now and
+          make a qualifying purchase, Buynew Original Products may earn a commission at no extra cost to you. Ratings, prices,
+          and discounts shown on demo cards are illustrative—verify final price, seller rating, and delivery dates on the official retailer app.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">B</span>
+      <span class="brand-text">
+        <span class="brand-title">BUYNEW <b>ORIGINAL</b></span>
+        <small>CURATED MULTI-APP STORE</small>
+      </span>
+    </a>
+    <p>
+      Affiliate Disclosure: Qualifying purchases made via Amazon, Flipkart, or Meesho links may earn a commission at no extra cost to you.
+      · <a href="privacy.html" style="color: #febd69; text-decoration: underline;">Privacy Policy</a>
+      · <a href="contact.html" style="color: #febd69; text-decoration: underline;">Contact</a>
+    </p>
+    <span>© <span id="year"></span> Buynew Original Products</span>
+  </footer>
+
+  <!-- Floating Compare Tray (when 1+ items selected) -->
+  <div class="compare-tray hidden" id="compareTray">
+    <span id="compareTrayText">0 items selected to compare</span>
+    <div class="compare-tray-actions">
+      <button class="button button-amber" type="button" id="openCompareNowBtn">Compare Now ⇄</button>
+      <button class="button button-outline" type="button" id="clearCompareBtn">Clear</button>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <a href="#deals"><span>🔥</span><small>Deals</small></a>
+    <a href="#products"><span>🛍️</span><small>Shop</small></a>
+    <button type="button" id="mobileCompareBtn"><span>⇄</span><small>Compare (<b id="mobileCompareCount">0</b>)</small></button>
+    <button type="button" id="mobileCartBtn"><span>🛒</span><small>Bag (<b id="mobileCartCount">0</b>)</small></button>
+    <button type="button" id="mobileAdminBtn"><span>⚙</span><small>Admin</small></button>
+  </nav>
+
+  <!-- Product Detail Modal (Amazon/Flipkart full view) -->
+  <div class="modal-backdrop hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+    <div class="modal product-modal">
+      <button class="close-button" type="button" data-close="productModal" aria-label="Close product details">×</button>
+      <div id="productDetail"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag / Multi-App Checkout Drawer -->
+  <div class="modal-backdrop hidden" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="modal cart-modal">
+      <button class="close-button" type="button" data-close="cartModal" aria-label="Close shopping bag">×</button>
+      <div class="modal-head">
+        <span class="eyebrow">MULTI-APP SHOPPING BAG</span>
+        <h2 id="cartTitle">Your Checkout Bag</h2>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartSummary" class="cart-summary hidden"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare Modal -->
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="modal compare-modal">
+      <button class="close-button" type="button" data-close="compareModal" aria-label="Close comparison">×</button>
+      <div class="modal-head">
+        <span class="eyebrow">SIDE-BY-SIDE COMPARISON</span>
+        <h2 id="compareTitle">Compare Products</h2>
+      </div>
+      <div id="compareContent"></div>
+    </div>
+  </div>
+
+  <!-- Pincode Delivery Checker Modal -->
+  <div class="modal-backdrop hidden" id="pincodeModal" role="dialog" aria-modal="true" aria-labelledby="pincodeTitle">
+    <div class="modal pincode-modal">
+      <button class="close-button" type="button" data-close="pincodeModal" aria-label="Close pincode checker">×</button>
+      <div class="modal-head">
+        <span class="eyebrow">DELIVERY LOCATION</span>
+        <h2 id="pincodeTitle">Choose your delivery pincode</h2>
+      </div>
+      <p class="form-note">Enter your 6-digit Indian pincode to view general delivery guidance before clicking through to Amazon, Flipkart, or Meesho.</p>
+      <form id="pincodeForm" class="pincode-form">
+        <input id="pincodeInput" type="text" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6" required placeholder="e.g. 500001 or 110001" />
+        <button class="button button-dark" type="submit">Apply Pincode</button>
+      </form>
+      <div id="pincodeResult" class="pincode-result hidden"></div>
+    </div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div class="modal-backdrop hidden" id="wishlistModal" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle">
+    <div class="modal wishlist-modal">
+      <button class="close-button" type="button" data-close="wishlistModal" aria-label="Close wishlist">×</button>
+      <div class="modal-head">
+        <span class="eyebrow">SAVED FOR LATER</span>
+        <h2 id="wishlistTitle">Your Saved Finds</h2>
+      </div>
+      <div id="wishlistItems" class="wishlist-items"></div>
+    </div>
+  </div>
+
+  <!-- Admin Workspace & Secure Login Modal -->
+  <div class="modal-backdrop hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="modal admin-modal">
+      <button class="close-button" type="button" data-close="adminModal" aria-label="Close store manager">×</button>
+      <div class="admin-top">
+        <div>
+          <span class="eyebrow">STORE MANAGEMENT</span>
+          <h2 id="adminTitle">Buynew Original Admin</h2>
+        </div>
+        <div class="admin-header-right">
+          <span class="demo-pill" id="backendModePill">CHECKING MODE...</span>
+          <button class="button button-outline hidden" type="button" id="adminLogoutBtn">Sign out</button>
+        </div>
+      </div>
+
+      <div id="adminAuthGate" class="auth-gate hidden">
+        <div class="auth-card">
+          <span class="eyebrow" id="authEyebrow">SECURE ADMIN LOGIN</span>
+          <h3 id="authHeading">Sign in to manage products</h3>
+          <p class="form-note" id="authDescription">
+            Enter your admin email and password to add, edit, or delete products in the shared database.
+          </p>
+          <form id="adminAuthForm" class="auth-form">
+            <label>Admin Email
+              <input id="authEmail" type="email" required autocomplete="username" placeholder="you@example.com" />
+            </label>
+            <label>Password
+              <input id="authPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="Minimum 8 characters" />
+            </label>
+            <div class="auth-error hidden" id="authError"></div>
+            <button class="button button-dark" type="submit" id="authSubmitBtn">Sign in ↗</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="adminWorkspaceBody">
+        <div class="admin-warning" id="adminModeBanner">Checking storage mode...</div>
+
+        <div class="admin-stats">
+          <div><b id="statProducts">0</b><small>Products</small></div>
+          <div><b id="statDeals">0</b><small>Today's Deals</small></div>
+          <div><b id="statAmazon">0</b><small>Amazon Links</small></div>
+          <div><b id="statFlipkart">0</b><small>Flipkart Links</small></div>
+          <div><b id="statMeesho">0</b><small>Meesho Links</small></div>
+        </div>
+
+        <div class="admin-tabs" role="tablist">
+          <button class="admin-tab active" type="button" data-tab="formTab">Add / Edit Product</button>
+          <button class="admin-tab" type="button" data-tab="catalogTab">Manage Catalog</button>
+          <button class="admin-tab" type="button" data-tab="channelsTab">Social Channels &amp; Backup</button>
+        </div>
+
+        <div class="admin-panel" id="formTab">
+          <form id="productForm" class="admin-form">
+            <input type="hidden" id="editId" />
+            <div class="form-head">
+              <h3 id="formTitle">Add a new product</h3>
+              <button class="button button-outline hidden" type="button" id="cancelEdit">Cancel edit</button>
+            </div>
+
+            <div class="form-grid">
+              <label>Product name *
+                <input id="pName" required placeholder="e.g. Wireless Bluetooth Earbuds" />
+              </label>
+              <label>Brand / Maker
+                <input id="pBrand" placeholder="e.g. AudioPick" />
+              </label>
+              <label>Category
+                <select id="pCategory">
+                  <option>Mobiles &amp; Accessories</option>
+                  <option>Gadgets &amp; Electronics</option>
+                  <option>Fashion</option>
+                  <option>Home &amp; Kitchen</option>
+                </select>
+              </label>
+              <label>Badge / Tag
+                <input id="pTag" placeholder="e.g. Under ₹999, Bestseller" />
+              </label>
+              <label>Best Price (₹)
+                <input id="pPrice" type="number" min="0" step="1" placeholder="799" />
+              </label>
+              <label>MRP / Old Price (₹)
+                <input id="pOldPrice" type="number" min="0" step="1" placeholder="1499" />
+              </label>
+              <label>Star Rating (1.0 - 5.0)
+                <input id="pRating" type="number" min="1" max="5" step="0.1" placeholder="4.4" />
+              </label>
+              <label>Reviews Count
+                <input id="pReviewCount" type="number" min="0" step="1" placeholder="1250" />
+              </label>
+
+              <div class="full deal-toggle-row">
+                <label class="check-inline">
+                  <input type="checkbox" id="pIsDeal" />
+                  <span>Feature in <strong>Today's Deals</strong></span>
+                </label>
+                <input id="pDealNote" placeholder="Deal highlight (e.g. 47% OFF · Today's Deal)" />
+              </div>
+
+              <label>Primary Buy Now App
+                <select id="pPrimaryPlatform">
+                  <option value="auto">Auto (lowest price / first link)</option>
+                  <option value="amazon">Amazon</option>
+                  <option value="flipkart">Flipkart</option>
+                  <option value="meesho">Meesho</option>
+                </select>
+              </label>
+              <label>Fallback Emoji
+                <input id="pEmoji" maxlength="4" placeholder="🎧" />
+              </label>
+
+              <label class="full">Product Image URL (or assets/products/...)
+                <input id="pImage" placeholder="https://... or assets/products/earbuds.svg" />
+              </label>
+              <label class="full">Or Upload Product Photo (under 900 KB)
+                <input id="pImageFile" type="file" accept="image/*" />
+              </label>
+
+              <label class="full">Short summary
+                <textarea id="pDescription" rows="2" placeholder="Who is this product useful for?"></textarea>
+              </label>
+
+              <label class="full">3 Key Features (one per line)
+                <textarea id="pFeatures" rows="3" placeholder="Up to 24h playback with case&#10;USB-C fast charging&#10;Lightweight pocket fit"></textarea>
+              </label>
+              <label>Advantages / Pros (one per line)
+                <textarea id="pPros" rows="2" placeholder="Good value under ₹999&#10;Clear voice calls"></textarea>
+              </label>
+              <label>Limitations / Cons (one per line)
+                <textarea id="pCons" rows="2" placeholder="No active noise cancellation&#10;Plastic lid feels light"></textarea>
+              </label>
+
+              <div class="full platform-inputs-box">
+                <strong>Direct Buy Now Links &amp; App Prices</strong>
+                <small>Paste your approved affiliate URLs from Amazon, Flipkart, or Meesho.</small>
+                <div class="platform-input-row">
+                  <label class="check-inline"><input type="checkbox" id="chkAmazon" checked /> Available on Amazon</label>
+                  <input id="pAmazon" type="url" placeholder="Amazon affiliate URL (https://amzn.to/...)" />
+                  <input id="pAmazonPrice" type="number" min="0" step="1" placeholder="Amazon ₹" />
+                </div>
+                <div class="platform-input-row">
+                  <label class="check-inline"><input type="checkbox" id="chkFlipkart" checked /> Available on Flipkart</label>
+                  <input id="pFlipkart" type="url" placeholder="Flipkart affiliate URL (https://fkrt.it/...)" />
+                  <input id="pFlipkartPrice" type="number" min="0" step="1" placeholder="Flipkart ₹" />
+                </div>
+                <div class="platform-input-row">
+                  <label class="check-inline"><input type="checkbox" id="chkMeesho" /> Available on Meesho</label>
+                  <input id="pMeesho" type="url" placeholder="Meesho product URL (https://meesho.com/...)" />
+                  <input id="pMeeshoPrice" type="number" min="0" step="1" placeholder="Meesho ₹" />
+                </div>
+              </div>
+
+              <label class="full">Product Video URL (YouTube, YouTube Shorts, or MP4)
+                <input id="pVideo" type="url" placeholder="https://youtube.com/shorts/... or https://youtu.be/..." />
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="button button-dark" type="submit" id="saveProduct">Save product</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="admin-panel hidden" id="catalogTab">
+          <div class="admin-list-heading">
+            <h3>Catalog items</h3>
+            <button class="plain-button danger-link" type="button" id="resetDemoBtn">Restore starter demo catalog</button>
+          </div>
+          <div id="adminProductList" class="admin-product-list"></div>
+        </div>
+
+        <div class="admin-panel hidden" id="channelsTab">
+          <form id="channelsForm" class="admin-form">
+            <h3>Social Media Channels</h3>
+            <p class="form-note">Connect your Instagram Reels, YouTube Shorts, and Telegram channel links.</p>
+            <div class="form-grid">
+              <label class="full">Instagram Page URL
+                <input id="cInstagram" type="url" placeholder="https://instagram.com/buyneworiginal" />
+              </label>
+              <label class="full">YouTube Shorts Channel URL
+                <input id="cYoutube" type="url" placeholder="https://youtube.com/@buyneworiginal" />
+              </label>
+              <label class="full">Telegram Deals Channel URL
+                <input id="cTelegram" type="url" placeholder="https://t.me/buyneworiginal" />
+              </label>
+            </div>
+            <div class="form-actions">
+              <button class="button button-dark" type="submit">Save channel links</button>
+            </div>
+          </form>
+
+          <div class="backup-box">
+            <h3>Backup &amp; Restore Data</h3>
+            <p class="form-note">Export your products and channel links as JSON, or import a saved backup into your shared database.</p>
+            <div class="backup-actions">
+              <button class="button button-outline" type="button" id="exportData">Export JSON backup ↓</button>
+              <label class="button button-outline import-btn">
+                Import JSON backup ↑
+                <input type="file" id="importData" accept=".json,application/json" hidden />
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

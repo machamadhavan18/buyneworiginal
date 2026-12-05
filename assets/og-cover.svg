@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7efe2"/>
+      <stop offset="55%" stop-color="#faf8f3"/>
+      <stop offset="100%" stop-color="#edd9ba"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="315" r="210" fill="#e9a13b" opacity="0.22"/>
+  <circle cx="150" cy="120" r="46" fill="#e9a13b"/>
+  <text x="150" y="135" font-family="Georgia, serif" font-size="44" font-weight="700" text-anchor="middle" fill="#1e1f1c">B</text>
+  <text x="218" y="130" font-family="Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#1e1f1c">BUYNEW ORIGINAL PRODUCTS</text>
+  <text x="104" y="255" font-family="Georgia, serif" font-size="68" font-weight="700" fill="#1e1f1c">Curated Finds.</text>
+  <text x="104" y="335" font-family="Georgia, serif" font-size="68" font-style="italic" fill="#be721b">Honest Reviews.</text>
+  <text x="104" y="405" font-family="Arial, sans-serif" font-size="28" fill="#4e5049">Compare &amp; buy directly from Amazon, Flipkart &amp; Meesho.</text>
+  <rect x="104" y="455" width="160" height="52" rx="26" fill="#232f3e"/>
+  <text x="184" y="489" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Amazon</text>
+  <rect x="282" y="455" width="160" height="52" rx="26" fill="#2874f0"/>
+  <text x="362" y="489" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Flipkart</text>
+  <rect x="460" y="455" width="160" height="52" rx="26" fill="#9f2089"/>
+  <text x="540" y="489" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Meesho</text>
+</svg>

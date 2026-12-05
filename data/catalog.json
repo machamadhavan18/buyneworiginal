@@ -1,0 +1,313 @@
+{
+  "products": [
+    {
+      "id": "demo-1",
+      "name": "True Wireless Bluetooth Earbuds",
+      "brand": "AudioPick",
+      "category": "Gadgets & Electronics",
+      "price": 799,
+      "oldPrice": 1499,
+      "rating": 4.4,
+      "reviewCount": 1480,
+      "tag": "Under ₹999",
+      "isDeal": true,
+      "dealNote": "47% OFF · Today's Deal",
+      "emoji": "🎧",
+      "image": "assets/products/earbuds.svg",
+      "description": "Compact pocket earbuds for daily calls, reels, and music without spending a lot.",
+      "features": [
+        "Up to 24 hours total playback with charging case",
+        "USB-C fast charging support",
+        "Touch controls for calls and tracks"
+      ],
+      "pros": [
+        "Lightweight pocket-friendly case",
+        "Good value under ₹999 for daily use"
+      ],
+      "cons": [
+        "No active noise cancellation",
+        "Average bass for heavy music listeners"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": false },
+      "primaryPlatform": "amazon",
+      "amazon": "",
+      "amazonPrice": 799,
+      "flipkart": "",
+      "flipkartPrice": 849,
+      "meesho": "",
+      "meeshoPrice": "",
+      "video": ""
+    },
+    {
+      "id": "demo-2",
+      "name": "Portable Rechargeable Mini Fan",
+      "brand": "BreezeGo",
+      "category": "Gadgets & Electronics",
+      "price": 529,
+      "oldPrice": 999,
+      "rating": 4.3,
+      "reviewCount": 920,
+      "tag": "Today's Deal",
+      "isDeal": true,
+      "dealNote": "47% OFF · Hot Pick",
+      "emoji": "🌀",
+      "image": "assets/products/minifan.svg",
+      "description": "Handy clip-on and desk mini fan useful for travel, study tables, and power cuts.",
+      "features": [
+        "3-speed airflow adjustment",
+        "USB rechargeable battery",
+        "Foldable stand & clip design"
+      ],
+      "pros": [
+        "Easy to carry in a college or travel bag",
+        "Works on desk or clipped to a shelf"
+      ],
+      "cons": [
+        "Max speed drains battery faster",
+        "Best for close personal cooling only"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": true },
+      "primaryPlatform": "meesho",
+      "amazon": "",
+      "amazonPrice": 549,
+      "flipkart": "",
+      "flipkartPrice": 579,
+      "meesho": "",
+      "meeshoPrice": 529,
+      "video": ""
+    },
+    {
+      "id": "demo-3",
+      "name": "Flexible LED Study Desk Lamp",
+      "brand": "GlowDesk",
+      "category": "Home & Kitchen",
+      "price": 429,
+      "oldPrice": 899,
+      "rating": 4.5,
+      "reviewCount": 2150,
+      "tag": "Under ₹499",
+      "isDeal": true,
+      "dealNote": "52% OFF · Student Pick",
+      "emoji": "💡",
+      "image": "assets/products/desklamp.svg",
+      "description": "Bendable 180° rechargeable desk lamp for reading, studying, and filming tabletop clips.",
+      "features": [
+        "3 brightness touch dimmer levels",
+        "360° flexible neck positioning",
+        "Eye-friendly diffused LED light"
+      ],
+      "pros": [
+        "Takes very little table space",
+        "Useful during night study or power cuts"
+      ],
+      "cons": [
+        "Light brightness is suited for one desk only",
+        "Needs frequent charging on highest mode"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": true },
+      "primaryPlatform": "meesho",
+      "amazon": "",
+      "amazonPrice": 449,
+      "flipkart": "",
+      "flipkartPrice": 469,
+      "meesho": "",
+      "meeshoPrice": 429,
+      "video": ""
+    },
+    {
+      "id": "demo-4",
+      "name": "Foldable Aluminum Mobile Stand",
+      "brand": "DeskPro",
+      "category": "Mobiles & Accessories",
+      "price": 279,
+      "oldPrice": 599,
+      "rating": 4.6,
+      "reviewCount": 3420,
+      "tag": "Bestseller",
+      "isDeal": true,
+      "dealNote": "53% OFF · Desk Must-Have",
+      "emoji": "📱",
+      "image": "assets/products/mobilestand.svg",
+      "description": "Sturdy angle-adjustable phone stand for video calls, reels watching, and desk setups.",
+      "features": [
+        "Anti-slip silicone base and cradle pads",
+        "Adjustable viewing height and tilt",
+        "Charging cable cutout slot"
+      ],
+      "pros": [
+        "Folds flat to fit in any pouch",
+        "Holds most smartphones steadily"
+      ],
+      "cons": [
+        "Not meant for heavy full-size tablets",
+        "Hinge is stiff initially"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": true },
+      "primaryPlatform": "meesho",
+      "amazon": "",
+      "amazonPrice": 299,
+      "flipkart": "",
+      "flipkartPrice": 319,
+      "meesho": "",
+      "meeshoPrice": 279,
+      "video": ""
+    },
+    {
+      "id": "demo-5",
+      "name": "Braided 65W Fast Charging Cable",
+      "brand": "VoltWire",
+      "category": "Mobiles & Accessories",
+      "price": 349,
+      "oldPrice": 699,
+      "rating": 4.4,
+      "reviewCount": 1890,
+      "tag": "Essential",
+      "isDeal": false,
+      "dealNote": "",
+      "emoji": "🔌",
+      "image": "assets/products/cable.svg",
+      "description": "Tangle-free nylon braided USB-C cable built for everyday phone and powerbank charging.",
+      "features": [
+        "Durable nylon braided exterior",
+        "Supports fast charging & data sync",
+        "1.5m comfortable reach length"
+      ],
+      "pros": [
+        "Lasts longer than basic PVC cables",
+        "Good everyday spare cable"
+      ],
+      "cons": [
+        "Fast charging speed depends on your adapter",
+        "Slightly thicker to coil into tiny pockets"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": false },
+      "primaryPlatform": "amazon",
+      "amazon": "",
+      "amazonPrice": 349,
+      "flipkart": "",
+      "flipkartPrice": 369,
+      "meesho": "",
+      "meeshoPrice": "",
+      "video": ""
+    },
+    {
+      "id": "demo-6",
+      "name": "Everyday Minimalist Backpack",
+      "brand": "UrbanCarry",
+      "category": "Fashion",
+      "price": 669,
+      "oldPrice": 1299,
+      "rating": 4.2,
+      "reviewCount": 760,
+      "tag": "Popular",
+      "isDeal": false,
+      "dealNote": "",
+      "emoji": "🎒",
+      "image": "assets/products/backpack.svg",
+      "description": "Water-resistant daily backpack with a padded sleeve for college, commute, and short trips.",
+      "features": [
+        "Padded compartment fits up to 15.6-inch laptops",
+        "Side bottle pocket + front quick zip",
+        "Lightweight water-repellent fabric"
+      ],
+      "pros": [
+        "Clean look for college or office",
+        "Affordable everyday option"
+      ],
+      "cons": [
+        "Not waterproof in heavy rain without a cover",
+        "Limited internal organizer pockets"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": true },
+      "primaryPlatform": "meesho",
+      "amazon": "",
+      "amazonPrice": 749,
+      "flipkart": "",
+      "flipkartPrice": 699,
+      "meesho": "",
+      "meeshoPrice": 669,
+      "video": ""
+    },
+    {
+      "id": "demo-7",
+      "name": "Airtight Kitchen Storage Container Set",
+      "brand": "PantryNeat",
+      "category": "Home & Kitchen",
+      "price": 379,
+      "oldPrice": 799,
+      "rating": 4.5,
+      "reviewCount": 1640,
+      "tag": "Home Pick",
+      "isDeal": false,
+      "dealNote": "",
+      "emoji": "🍱",
+      "image": "assets/products/kitchenset.svg",
+      "description": "Stackable BPA-free kitchen jars for pulses, snacks, and dry pantry organization.",
+      "features": [
+        "Clear body to check contents easily",
+        "Stackable space-saving lids",
+        "Food-grade BPA-free plastic"
+      ],
+      "pros": [
+        "Keeps kitchen shelves neat and uniform",
+        "Easy to wash and lightweight"
+      ],
+      "cons": [
+        "Check lid tightness for humid climates",
+        "Not meant for microwave heating"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": true },
+      "primaryPlatform": "meesho",
+      "amazon": "",
+      "amazonPrice": 429,
+      "flipkart": "",
+      "flipkartPrice": 399,
+      "meesho": "",
+      "meeshoPrice": 379,
+      "video": ""
+    },
+    {
+      "id": "demo-8",
+      "name": "BT Calling Smart Watch",
+      "brand": "PulseFit",
+      "category": "Gadgets & Electronics",
+      "price": 1299,
+      "oldPrice": 2499,
+      "rating": 4.1,
+      "reviewCount": 2980,
+      "tag": "Best Value",
+      "isDeal": false,
+      "dealNote": "",
+      "emoji": "⌚",
+      "image": "assets/products/smartwatch.svg",
+      "description": "Large-display budget smartwatch with Bluetooth calling, notifications, and step tracking.",
+      "features": [
+        "1.83-inch bright display with custom watch faces",
+        "Bluetooth calling & notification alerts",
+        "Multiple sports and step modes"
+      ],
+      "pros": [
+        "Good screen visibility for the price",
+        "Useful quick notifications on the wrist"
+      ],
+      "cons": [
+        "Health sensors are for general fitness reference only",
+        "Calling mode reduces battery backup"
+      ],
+      "platforms": { "amazon": true, "flipkart": true, "meesho": false },
+      "primaryPlatform": "amazon",
+      "amazon": "",
+      "amazonPrice": 1299,
+      "flipkart": "",
+      "flipkartPrice": 1349,
+      "meesho": "",
+      "meeshoPrice": "",
+      "video": ""
+    }
+  ],
+  "channels": {
+    "instagram": "",
+    "youtube": "",
+    "telegram": ""
+  }
+}

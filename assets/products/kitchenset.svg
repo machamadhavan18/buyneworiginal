@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <radialGradient id="g7" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#efe8df"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g7)"/>
+  <ellipse cx="300" cy="368" rx="170" ry="20" fill="#d3c9bd" opacity="0.65"/>
+  <!-- Left tall jar -->
+  <rect x="145" y="140" width="95" height="210" rx="14" fill="#e3eceb" stroke="#9db2b0" stroke-width="4"/>
+  <rect x="140" y="126" width="105" height="24" rx="8" fill="#2d3330"/>
+  <rect x="158" y="215" width="69" height="120" rx="8" fill="#d99b52" opacity="0.65"/>
+  <!-- Middle tallest jar -->
+  <rect x="252" y="102" width="98" height="248" rx="14" fill="#e3eceb" stroke="#9db2b0" stroke-width="4"/>
+  <rect x="247" y="88" width="108" height="24" rx="8" fill="#2d3330"/>
+  <rect x="265" y="190" width="72" height="146" rx="8" fill="#8f5933" opacity="0.55"/>
+  <!-- Right medium jar -->
+  <rect x="362" y="180" width="95" height="170" rx="14" fill="#e3eceb" stroke="#9db2b0" stroke-width="4"/>
+  <rect x="357" y="166" width="105" height="24" rx="8" fill="#2d3330"/>
+  <rect x="375" y="242" width="69" height="94" rx="8" fill="#688d5d" opacity="0.65"/>
+</svg>
